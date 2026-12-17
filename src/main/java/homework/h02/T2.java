@@ -1,6 +1,6 @@
 package homework.h02;
 
-// рівень, який вже стоїть у шаблоні
+// advanced
 // https://leetcode.com/problems/a-number-after-a-double-reversal/
 public class T2 {
     public boolean isSameAfterReversals(int num) {
